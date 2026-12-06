@@ -1,0 +1,19 @@
+{
+  "result": "passed",
+  "archive_bytes": 89331944,
+  "archive_sha256": "963ac92f351b46661510a2c5fe51788a85c0749d6baf7ebda2228f3aa888e93e",
+  "decoded_bytes": 1000000000,
+  "restored_sha256": "159b85351e5f76e60cbe32e04c677847a9ecba3adc79addab6f4c6c7aa3744bc",
+  "compared_bytes": 1000000000,
+  "decoder_exit": 0,
+  "decoder_bytes": 179766,
+  "packed_weights_bytes": 3734300,
+  "text_payload_bytes": 85417870,
+  "trailer_bytes": 8,
+  "decode_seconds": 148423.649607894,
+  "verify_output_seconds": 3.0950090429978445,
+  "decode_started_unix": 1796396996.4286942,
+  "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "peak_child_rss_kib": 10224624
+}

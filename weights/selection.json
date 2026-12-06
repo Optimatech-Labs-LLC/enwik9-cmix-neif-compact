@@ -1,0 +1,1234 @@
+[
+ {
+  "family": 0,
+  "layer": 0,
+  "stock": 18165,
+  "candidate": 18278,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 2,
+  "layer": 0,
+  "stock": 2982,
+  "candidate": 2959,
+  "rank": 81,
+  "selected": true
+ },
+ {
+  "family": 4,
+  "layer": 0,
+  "stock": 2819,
+  "candidate": 2914,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 7,
+  "layer": 0,
+  "stock": 1514,
+  "candidate": 1563,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 9,
+  "layer": 0,
+  "stock": 2261,
+  "candidate": 2289,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 12,
+  "layer": 0,
+  "stock": 5121,
+  "candidate": 5158,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 14,
+  "layer": 0,
+  "stock": 5228,
+  "candidate": 5357,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 16,
+  "layer": 0,
+  "stock": 5814,
+  "candidate": 5936,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 18,
+  "layer": 0,
+  "stock": 5545,
+  "candidate": 5673,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 20,
+  "layer": 0,
+  "stock": 17491,
+  "candidate": 16497,
+  "rank": 1,
+  "selected": true
+ },
+ {
+  "family": 25,
+  "layer": 1,
+  "stock": 13084,
+  "candidate": 13217,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 1,
+  "stock": 13134,
+  "candidate": 13312,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 1,
+  "stock": 14851,
+  "candidate": 15009,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 1,
+  "stock": 4302,
+  "candidate": 4438,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 1,
+  "stock": 4479,
+  "candidate": 4606,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 1,
+  "stock": 4990,
+  "candidate": 5139,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 1,
+  "stock": 5183,
+  "candidate": 5310,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 1,
+  "stock": 15130,
+  "candidate": 14915,
+  "rank": 1,
+  "selected": true
+ },
+ {
+  "family": 54,
+  "layer": 1,
+  "stock": 83265,
+  "candidate": 83410,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 1,
+  "stock": 81264,
+  "candidate": 81591,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 2,
+  "stock": 13551,
+  "candidate": 13729,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 2,
+  "stock": 13676,
+  "candidate": 13876,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 2,
+  "stock": 15271,
+  "candidate": 15481,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 2,
+  "stock": 4534,
+  "candidate": 4679,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 2,
+  "stock": 4599,
+  "candidate": 4748,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 2,
+  "stock": 5090,
+  "candidate": 5248,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 2,
+  "stock": 5241,
+  "candidate": 5392,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 2,
+  "stock": 15974,
+  "candidate": 16142,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 54,
+  "layer": 2,
+  "stock": 82276,
+  "candidate": 82591,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 2,
+  "stock": 79213,
+  "candidate": 79517,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 3,
+  "stock": 12793,
+  "candidate": 12961,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 3,
+  "stock": 13282,
+  "candidate": 13474,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 3,
+  "stock": 15162,
+  "candidate": 15367,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 3,
+  "stock": 4443,
+  "candidate": 4584,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 3,
+  "stock": 4624,
+  "candidate": 4730,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 3,
+  "stock": 5017,
+  "candidate": 5176,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 3,
+  "stock": 5068,
+  "candidate": 5218,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 3,
+  "stock": 15712,
+  "candidate": 15898,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 54,
+  "layer": 3,
+  "stock": 78948,
+  "candidate": 79289,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 3,
+  "stock": 75120,
+  "candidate": 75445,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 4,
+  "stock": 13207,
+  "candidate": 12305,
+  "rank": 194,
+  "selected": true
+ },
+ {
+  "family": 29,
+  "layer": 4,
+  "stock": 4849,
+  "candidate": 4829,
+  "rank": 209,
+  "selected": true
+ },
+ {
+  "family": 33,
+  "layer": 4,
+  "stock": 5151,
+  "candidate": 5304,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 4,
+  "stock": 14844,
+  "candidate": 14372,
+  "rank": 82,
+  "selected": true
+ },
+ {
+  "family": 54,
+  "layer": 4,
+  "stock": 79630,
+  "candidate": 79965,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 4,
+  "stock": 77676,
+  "candidate": 78064,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 5,
+  "stock": 13579,
+  "candidate": 13750,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 5,
+  "stock": 14005,
+  "candidate": 14210,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 5,
+  "stock": 15649,
+  "candidate": 15829,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 5,
+  "stock": 4520,
+  "candidate": 4657,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 5,
+  "stock": 4800,
+  "candidate": 4934,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 5,
+  "stock": 4945,
+  "candidate": 5103,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 5,
+  "stock": 4980,
+  "candidate": 5139,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 5,
+  "stock": 15954,
+  "candidate": 16133,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 54,
+  "layer": 5,
+  "stock": 77799,
+  "candidate": 78149,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 5,
+  "stock": 75040,
+  "candidate": 75408,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 6,
+  "stock": 13479,
+  "candidate": 13684,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 6,
+  "stock": 13732,
+  "candidate": 13940,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 6,
+  "stock": 15114,
+  "candidate": 15296,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 6,
+  "stock": 4555,
+  "candidate": 4706,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 6,
+  "stock": 4834,
+  "candidate": 4962,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 6,
+  "stock": 4826,
+  "candidate": 4986,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 6,
+  "stock": 4972,
+  "candidate": 5130,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 6,
+  "stock": 15571,
+  "candidate": 15737,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 54,
+  "layer": 6,
+  "stock": 78795,
+  "candidate": 79139,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 6,
+  "stock": 75542,
+  "candidate": 75876,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 7,
+  "stock": 13267,
+  "candidate": 13459,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 7,
+  "stock": 13700,
+  "candidate": 13912,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 7,
+  "stock": 15591,
+  "candidate": 15769,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 7,
+  "stock": 4549,
+  "candidate": 4696,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 7,
+  "stock": 4711,
+  "candidate": 4842,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 7,
+  "stock": 4710,
+  "candidate": 4870,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 7,
+  "stock": 4840,
+  "candidate": 4998,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 7,
+  "stock": 15865,
+  "candidate": 16047,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 54,
+  "layer": 7,
+  "stock": 76972,
+  "candidate": 77269,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 7,
+  "stock": 71702,
+  "candidate": 71934,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 8,
+  "stock": 13110,
+  "candidate": 11539,
+  "rank": 193,
+  "selected": true
+ },
+ {
+  "family": 29,
+  "layer": 8,
+  "stock": 4612,
+  "candidate": 4504,
+  "rank": 209,
+  "selected": true
+ },
+ {
+  "family": 33,
+  "layer": 8,
+  "stock": 5213,
+  "candidate": 5365,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 8,
+  "stock": 15315,
+  "candidate": 13600,
+  "rank": 66,
+  "selected": true
+ },
+ {
+  "family": 54,
+  "layer": 8,
+  "stock": 78393,
+  "candidate": 78645,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 8,
+  "stock": 74870,
+  "candidate": 75184,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 9,
+  "stock": 13524,
+  "candidate": 13722,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 9,
+  "stock": 13585,
+  "candidate": 13783,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 9,
+  "stock": 15560,
+  "candidate": 15708,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 9,
+  "stock": 4479,
+  "candidate": 4624,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 9,
+  "stock": 4749,
+  "candidate": 4864,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 9,
+  "stock": 4932,
+  "candidate": 5089,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 9,
+  "stock": 5079,
+  "candidate": 5234,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 9,
+  "stock": 15879,
+  "candidate": 16059,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 54,
+  "layer": 9,
+  "stock": 80236,
+  "candidate": 80555,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 9,
+  "stock": 78045,
+  "candidate": 78400,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 10,
+  "stock": 13425,
+  "candidate": 13615,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 10,
+  "stock": 13300,
+  "candidate": 13500,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 10,
+  "stock": 15056,
+  "candidate": 15244,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 10,
+  "stock": 4527,
+  "candidate": 4669,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 10,
+  "stock": 4776,
+  "candidate": 4895,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 10,
+  "stock": 4971,
+  "candidate": 5133,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 10,
+  "stock": 5067,
+  "candidate": 5217,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 10,
+  "stock": 15502,
+  "candidate": 15671,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 54,
+  "layer": 10,
+  "stock": 81201,
+  "candidate": 81521,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 10,
+  "stock": 78481,
+  "candidate": 78815,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 11,
+  "stock": 12939,
+  "candidate": 13100,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 11,
+  "stock": 12912,
+  "candidate": 13103,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 11,
+  "stock": 14952,
+  "candidate": 15149,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 11,
+  "stock": 4210,
+  "candidate": 4331,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 11,
+  "stock": 4486,
+  "candidate": 4594,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 11,
+  "stock": 4821,
+  "candidate": 4979,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 11,
+  "stock": 4922,
+  "candidate": 5066,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 11,
+  "stock": 15316,
+  "candidate": 15510,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 54,
+  "layer": 11,
+  "stock": 80853,
+  "candidate": 81169,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 11,
+  "stock": 78307,
+  "candidate": 78671,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 12,
+  "stock": 13723,
+  "candidate": 11928,
+  "rank": 193,
+  "selected": true
+ },
+ {
+  "family": 29,
+  "layer": 12,
+  "stock": 4715,
+  "candidate": 4516,
+  "rank": 209,
+  "selected": true
+ },
+ {
+  "family": 33,
+  "layer": 12,
+  "stock": 4287,
+  "candidate": 4333,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 12,
+  "stock": 15878,
+  "candidate": 14028,
+  "rank": 82,
+  "selected": true
+ },
+ {
+  "family": 54,
+  "layer": 12,
+  "stock": 80094,
+  "candidate": 80356,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 12,
+  "stock": 75592,
+  "candidate": 75846,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 13,
+  "stock": 13280,
+  "candidate": 13470,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 13,
+  "stock": 13499,
+  "candidate": 13704,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 13,
+  "stock": 14661,
+  "candidate": 14856,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 13,
+  "stock": 4575,
+  "candidate": 4723,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 13,
+  "stock": 4751,
+  "candidate": 4872,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 13,
+  "stock": 4886,
+  "candidate": 5050,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 13,
+  "stock": 5091,
+  "candidate": 5231,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 13,
+  "stock": 15495,
+  "candidate": 15670,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 54,
+  "layer": 13,
+  "stock": 82064,
+  "candidate": 82358,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 13,
+  "stock": 78997,
+  "candidate": 79361,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 14,
+  "stock": 13522,
+  "candidate": 13710,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 14,
+  "stock": 13240,
+  "candidate": 13427,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 14,
+  "stock": 14842,
+  "candidate": 15037,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 14,
+  "stock": 4432,
+  "candidate": 4566,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 14,
+  "stock": 4577,
+  "candidate": 4709,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 14,
+  "stock": 4853,
+  "candidate": 5010,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 14,
+  "stock": 5016,
+  "candidate": 5165,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 14,
+  "stock": 15131,
+  "candidate": 15305,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 54,
+  "layer": 14,
+  "stock": 82099,
+  "candidate": 82368,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 14,
+  "stock": 77494,
+  "candidate": 77782,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 15,
+  "stock": 13037,
+  "candidate": 13207,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 29,
+  "layer": 15,
+  "stock": 13475,
+  "candidate": 13670,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 15,
+  "stock": 14909,
+  "candidate": 15106,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 37,
+  "layer": 15,
+  "stock": 4616,
+  "candidate": 4757,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 40,
+  "layer": 15,
+  "stock": 4807,
+  "candidate": 4923,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 44,
+  "layer": 15,
+  "stock": 4915,
+  "candidate": 5076,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 47,
+  "layer": 15,
+  "stock": 5040,
+  "candidate": 5192,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 15,
+  "stock": 15441,
+  "candidate": 15612,
+  "rank": 0,
+  "selected": false
+ },
+ {
+  "family": 54,
+  "layer": 15,
+  "stock": 80719,
+  "candidate": 80994,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 15,
+  "stock": 74781,
+  "candidate": 75019,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 25,
+  "layer": 16,
+  "stock": 12538,
+  "candidate": 12169,
+  "rank": 209,
+  "selected": true
+ },
+ {
+  "family": 29,
+  "layer": 16,
+  "stock": 4634,
+  "candidate": 4660,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 33,
+  "layer": 16,
+  "stock": 4523,
+  "candidate": 4633,
+  "rank": 209,
+  "selected": false
+ },
+ {
+  "family": 51,
+  "layer": 16,
+  "stock": 14778,
+  "candidate": 14513,
+  "rank": 81,
+  "selected": true
+ },
+ {
+  "family": 54,
+  "layer": 16,
+  "stock": 81064,
+  "candidate": 81335,
+  "rank": 81,
+  "selected": false
+ },
+ {
+  "family": 57,
+  "layer": 16,
+  "stock": 75860,
+  "candidate": 76140,
+  "rank": 209,
+  "selected": false
+ }
+]
